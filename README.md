@@ -75,8 +75,16 @@ Desenvolvo com apoio de IA: defino o problema, oriento a solução, reviso e tes
 ## 📊 Atividade no GitHub
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Caiozmartins&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Caiozmartins&layout=compact&theme=github_dark&hide_border=true&langs_count=6&locale=pt-br&card_width=360" alt="Linguagens mais usadas" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Caiozmartins&show_icons=true&hide_border=true&hide_rank=true&locale=pt-br&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Caiozmartins&show_icons=true&hide_border=true&hide_rank=true&locale=pt-br&theme=default" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Caiozmartins&show_icons=true&hide_border=true&hide_rank=true&locale=pt-br&theme=default" alt="Estatísticas do GitHub" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Caiozmartins&layout=compact&hide_border=true&langs_count=6&locale=pt-br&card_width=360&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Caiozmartins&layout=compact&hide_border=true&langs_count=6&locale=pt-br&card_width=360&theme=default" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Caiozmartins&layout=compact&hide_border=true&langs_count=6&locale=pt-br&card_width=360&theme=default" alt="Linguagens mais usadas" />
+</picture>
 </div>
 
 ## 📫 Contato
