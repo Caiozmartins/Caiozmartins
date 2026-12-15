@@ -70,7 +70,7 @@ Desenvolvo com apoio de IA: defino o problema, oriento a solução, reviso e tes
 | Projeto | O que é | Stack |
 | --- | --- | --- |
 | [me-pague-App](https://github.com/Caiozmartins/me-pague-App) | App de controle de gastos no cartão de crédito, com login e regras do Firestore que isolam os dados de cada usuário | React Native, TypeScript, Firebase |
-| [apple-academy-study](https://github.com/Caiozmartins/apple-academy-study) | Sistema de aprendizado para a Apple Developer Academy com IA integrada | JavaScript |
+| **ChaveOS** 🔒 *(repositório privado)* | SaaS para donos de chaveiros tirarem a gestão do papel, com várias empresas na mesma plataforma e dados isolados entre elas. Em desenvolvimento, com auditoria de segurança por fases | Next.js, TypeScript, Supabase |
 
 ## 📊 Atividade no GitHub
 
