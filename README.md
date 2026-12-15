@@ -117,7 +117,7 @@ RGVmZXNhIGNvbWXDp2EgY29tIHZpc2liaWxpZGFkZTogc2VtIGxvZ3MsIG7Do28gaMOhIGRldGVjw6fD
 </div>
 
 <div align="center">
-<sub>🐍 Minhas contribuições viram uma cobrinha que é atualizada todo dia</sub><br/>
+<sub>🐍 Minhas contribuições </sub><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caiozmartins/Caiozmartins/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Caiozmartins/Caiozmartins/output/github-snake.svg" />
