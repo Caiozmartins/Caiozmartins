@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou o Caio 👋
 
-<!--
-**Caiozmartins/Caiozmartins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software (UCB) e estagiário em desenvolvimento de software.
+Estou migrando para **segurança da informação**, com foco em **blue team e SOC**.
 
-Here are some ideas to get you started:
+## 🔐 O que estou estudando agora
+- Fundamentos de cibersegurança e redes (Cisco Networking Academy)
+- Análise de tráfego com Wireshark
+- Linux, Windows e Active Directory em laboratório
+- Próximos passos: SIEM, Wazuh, MITRE ATT&CK e CompTIA Security+
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧪 Laboratórios e registros
+- **cyber-estudos**: registro diário de estudos e glossário inglês-português
+- Em breve: análises de tráfego, laboratórios de SOC e investigação de phishing
+
+## 🛠️ Ferramentas e linguagens
+Linux · Wireshark · Python · Git · TypeScript
+
+## 📫 Contato
+LinkedIn: cole aqui o link do seu perfil
+
+*Distrito Federal, Brasil*
